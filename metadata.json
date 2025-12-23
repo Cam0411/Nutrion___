@@ -1,0 +1,7 @@
+{
+  "name": "NutriAI - Chuyên Gia Dinh Dưỡng Thông Minh",
+  "description": "Ứng dụng tư vấn dinh dưỡng cá nhân hóa sử dụng AI để hỗ trợ tăng cân, giảm cân, tăng cơ và Eat Clean.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
